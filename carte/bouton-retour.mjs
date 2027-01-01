@@ -1,0 +1,2 @@
+/* © 2026 Arnaud Debaecker. Tous droits réservés. Toute reproduction ou modification sans autorisation est interdite. Les ressources tierces gardent leur licence. */
+function i(r,s){let t=history.state??0;const o=()=>queueMicrotask(()=>{const e=r();for(e<t&&history.go(e-t);t<e;)history.pushState(++t,"");t=e});return addEventListener("popstate",()=>{t=history.state??0,r()>t&&s(),o()}),o(),o}export{i as configurerRetour};

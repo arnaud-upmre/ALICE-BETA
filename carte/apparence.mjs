@@ -1,0 +1,2 @@
+/* © 2026 Arnaud Debaecker. Tous droits réservés. Toute reproduction ou modification sans autorisation est interdite. Les ressources tierces gardent leur licence. */
+const o=[["light dark","Auto"],["light","Clair"],["dark","Sombre"]],t=matchMedia("(prefers-color-scheme:dark)");function c(a,e){document.documentElement.style.colorScheme=e;const r=()=>a.setGlobalStateProperty("sombre",e==="dark"||e!=="light"&&t.matches);t.onchange=r,r()}export{c as afficherApparence,o as apparences};

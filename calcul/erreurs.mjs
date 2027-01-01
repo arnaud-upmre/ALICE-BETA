@@ -1,0 +1,2 @@
+/* © 2026 Arnaud Debaecker. Tous droits réservés. Toute reproduction ou modification sans autorisation est interdite. Les ressources tierces gardent leur licence. */
+class s extends Error{}class n extends Error{}class t extends Error{constructor(){super("Cette fiche ou cette page est introuvable.")}}const o="Les données d’ALICE ne répondent pas. Vérifiez la connexion, puis réessayez.",c=e=>e.catch(r=>{throw Error(o,{cause:r})});function a(e,r){if(!e.has(r))throw new t;return e.get(r)}export{n as AConfirmer,t as Introuvable,o as PANNE,s as Refus,c as charger,a as exiger};

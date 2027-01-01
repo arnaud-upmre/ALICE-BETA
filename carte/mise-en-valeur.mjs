@@ -1,0 +1,2 @@
+/* © 2026 Arnaud Debaecker. Tous droits réservés. Toute reproduction ou modification sans autorisation est interdite. Les ressources tierces gardent leur licence. */
+import{element as i,chargerCartographie as m}from"../commun/commun.mjs";let n;const u=()=>n?.remove();async function l(t,a){const{Marker:r}=await m();u();const e=i("div",null,"anneau"),o=n=new r({element:e}).setLngLat(a).addTo(t);e.onanimationend=()=>o.remove()}export{u as eteindre,l as mettreEnValeur};
